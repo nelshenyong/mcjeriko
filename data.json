@@ -1,0 +1,107 @@
+﻿{
+  "profile": {
+    "name": "Jeriko",
+    "location": "Palembang, Indonesia",
+    "locationDetail": "Palembang, Sumatera Selatan",
+    "tagline": "Fun â€¢ Energetic â€¢ Unforgettable",
+    "eyebrow": "YOUR EVENT, YOUR MOMENT",
+    "heroTitleLine1": "Biar acaranya",
+    "heroTitleLine2": "nggak biasa.",
+    "heroDescription": "Bikin acara lebih hidup, lebih seru, dan penuh momen memorable. Dari Sweet Seventeen sampai wedding, Jeriko siap nemenin setiap momen spesial dengan pembawaan yang asik, lucu, dan interaktif.",
+    "heroImage": "assets/images/mc-1.jpg",
+    "aboutTitleLine1": "Bukan cuma",
+    "aboutTitleLine2": "pembawa acara.",
+    "aboutText": "Kenalan dengan Jeriko, MC yang suka mencairkan suasana dan bikin tamu ikut terlibat. Bukan cuma membacakan rundown, tapi juga membangun energi, menghadirkan tawa, dan menjaga setiap momen acara tetap berkesan.",
+    "aboutHighlight": "Bawa energi. Cairkan suasana. Bikin momen jadi cerita.",
+    "contactText": "Ada acara yang lagi kamu persiapkan? Yuk, ngobrol bareng Jeriko untuk cek jadwal, diskusi konsep, dan sesuaikan paket dengan kebutuhan acaramu.",
+    "footerText": "Made for moments worth remembering."
+  },
+  "contact": {
+    "whatsappNumber": "6288272381124",
+    "whatsappMessage": "Halo Jeriko! Saya tertarik menggunakan jasa MC untuk acara saya. Boleh tanya-tanya dulu?",
+    "socials": [
+      {
+        "name": "Instagram",
+        "username": "@jeriko_1106",
+        "url": "https://instagram.com/jeriko_1106"
+      }
+    ]
+  },
+  "services": [
+    {
+      "title": "Sweet Seventeen",
+      "description": "Birthday party yang lebih hidup, seru, dan penuh momen memorable."
+    },
+    {
+      "title": "Sangjit \u0026 Tingjing",
+      "description": "Momen keluarga yang hangat, tertata, dan tetap terasa akrab."
+    },
+    {
+      "title": "Wedding",
+      "description": "Menemani hari spesial dengan suasana romantis, fun, dan berkesan."
+    },
+    {
+      "title": "Other Events",
+      "description": "Gathering, corporate event, school event, launching, dan acara lainnya."
+    }
+  ],
+  "gallery": [
+    {
+      "image": "assets/images/mc-5.jpg",
+      "caption": "Interaksi bersama tamu"
+    },
+    {
+      "image": "assets/images/mc-6.jpg",
+      "caption": "Sweet Seventeen"
+    },
+    {
+      "image": "assets/images/mc-7.jpg",
+      "caption": "Keseruan bersama tamu"
+    },
+    {
+      "image": "assets/images/mc-8.jpg",
+      "caption": "Wedding celebration"
+    }
+  ],
+  "pricing": {
+    "currency": "Rp",
+    "footnote": "Harga dapat dikustom sesuai kebutuhan, konsep, lokasi, dan durasi acara. Hubungi Jeriko melalui WhatsApp untuk konsultasi dan penawaran.",
+    "packages": [
+      {
+        "name": "MC Only",
+        "label": "SIMPLE \u0026 FUN",
+        "price": "Rp800.000",
+        "description": "Layanan MC untuk memandu acara agar berjalan lancar, hidup, dan berkesan.",
+        "features": [
+          "MC untuk acara kamu",
+          "Pembawaan asik, lucu \u0026 interaktif",
+          "Koordinasi dasar rundown"
+        ]
+      },
+      {
+        "name": "MC + Event Organizer",
+        "label": "EVENT FAVORITE",
+        "price": "Rp1.000.000",
+        "description": "Paket MC sekaligus dukungan tim untuk membantu operasional acara.",
+        "features": [
+          "Semua benefit MC Only",
+          "2 crew: operator \u0026 runner acara",
+          "Pembuatan rundown acara"
+        ],
+        "featured": true
+      },
+      {
+        "name": "MC + Event Planner",
+        "label": "FULL EXPERIENCE",
+        "price": "Rp1.300.000",
+        "description": "Paket lengkap dengan dukungan event organizer dan perencanaan vendor.",
+        "features": [
+          "Semua benefit MC + Event Organizer",
+          "Perencanaan vendor acara",
+          "Rekomendasi vendor sesuai kebutuhan",
+          "Membantu memilih vendor untuk acara"
+        ]
+      }
+    ]
+  }
+}
