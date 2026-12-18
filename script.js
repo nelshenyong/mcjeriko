@@ -14,9 +14,11 @@
     document.getElementById('heroWhatsapp').href=wa;document.getElementById('contactWhatsapp').href=wa;
     document.getElementById('serviceGrid').innerHTML=data.services.map((s,i)=>`<article class="service-card"><span class="service-number">0${i+1} / SERVICE</span><h3>${escapeHTML(s.title)}</h3><p>${escapeHTML(s.description)}</p></article>`).join('');
     document.getElementById('galleryGrid').innerHTML=data.gallery.map(g=>`<figure class="gallery-item"><img src="${escapeAttr(g.image)}" alt="${escapeAttr(g.caption)}" loading="lazy" onerror="this.src='assets/images/photo-placeholder.svg'"><span>${escapeHTML(g.caption)}</span></figure>`).join('');
-    document.getElementById('priceGrid').innerHTML=data.pricing.packages.map(pkg=>`<article class="price-card ${pkg.featured?'featured':''}"><span class="tag">${escapeHTML(pkg.label||'MC PACKAGE')}</span><h3>${escapeHTML(pkg.name)}</h3><p>${escapeHTML(pkg.description)}</p><div class="price">${escapeHTML(pkg.price)}</div><ul>${pkg.features.map(f=>`<li>${escapeHTML(f)}</li>`).join('')}</ul><a href="${wa}">Tanya paket ini ↗</a></article>`).join('');
+    document.getElementById('priceGrid').innerHTML=data.pricing.packages.map(pkg=>`<article class="price-card ${pkg.featured?'featured':''}"><span class="tag">${escapeHTML(pkg.label||'MC PACKAGE')}</span><h3>${escapeHTML(pkg.name)}</h3><p>${escapeHTML(pkg.description)}</p><div class="price">${escapeHTML(pkg.price)}</div><ul>${pkg.features.map(f=>`<li>${escapeHTML(f)}</li>`).join('')}</ul><a href="${wa}">Tanya paket ini <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></article>`).join('');
     set('priceFootnote',data.pricing.footnote);
-    document.getElementById('socialLinks').innerHTML=c.socials.map(s=>`<a href="${escapeAttr(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(s.name)} ${escapeHTML(s.username)} ↗</a>`).join('');
+    document.getElementById('socialLinks').innerHTML=c.socials.map(s=>`<a href="${escapeAttr(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(s.name)} ${escapeHTML(s.username)} <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>`).join('');
+    const instagram=c.socials.find(s=>s.name.toLowerCase()==='instagram');
+    if(instagram){const profile=document.getElementById('instagramProfile');profile.querySelector('.instagram-copy strong').textContent=instagram.username;profile.querySelector('.instagram-link').href=instagram.url;}
     document.title=`${p.name} | MC Palembang`;
   }catch(error){console.error(error);document.body.insertAdjacentHTML('afterbegin','<p style="padding:12px;text-align:center;background:#8b3434;color:white">Data website belum dapat dimuat. Jalankan melalui Live Server atau hosting web, jangan buka index.html langsung.</p>')}
 }

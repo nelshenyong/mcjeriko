@@ -12,9 +12,9 @@ Website profil MC satu halaman, responsive dan cocok untuk GitHub Pages. Data ko
 **Nomor WhatsApp:** gunakan format internasional tanpa `+`, spasi, atau tanda baca. Contoh Indonesia: `62812xxxxxxxx`.
 
 ## Cara mengganti foto
-Simpan foto asli milik MC ke folder `assets/images/` dengan nama:
-- `hero.jpg` — foto utama/portrait.
-- `mc-1.jpg` sampai `mc-5.jpg` — foto saat memandu acara.
+Simpan foto WebP ke folder `assets/images/` dengan nama yang digunakan pada `data.json`:
+- `mc-1.webp` untuk foto utama.
+- `mc-5.webp` sampai `mc-8.webp` untuk galeri.
 
 Jika jumlah foto ingin ditambah, tambahkan objek baru pada array `gallery` di `data.json`.
 
